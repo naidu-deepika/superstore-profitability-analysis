@@ -7,6 +7,11 @@ Where is profit being lost, and what discount limit would protect it?
 
 ## Data
 [Superstore dataset (Kaggle)](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final): 2014–2017, 9,993 rows after removing 1 duplicate.
+## Data cleaning
+- Fixed US date formats
+- Set correct data types
+- Trimmed extra spaces
+- Removed 1 duplicate row (9,994 → 9,993)
 
 ## Tools
 Excel (Power Query, Pivot Tables, slicers) and MySQL
